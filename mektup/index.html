@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel Mektup</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="hearts-background">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <div class="envelope" id="envelope">
+            <div class="letter" id="letter">
+                <p class="greeting">Sevgili Berkan'a,</p>
+                
+                <p>Benim aşkımmmmmm.</p>
+                <p>Yüzün biraz gülsün diye sana mesajımı böyle iletmek istedim.</p>
+
+                
+                <p> Sınavında başarılar dilerim askim.</p>
+                <p> Çok başarılı olacağını biliyorum.</p>
+                
+                <p class="signature">Seni çok seviyorum.</p>
+                <p class="sender">Selin</p>
+            </div>
+            <div class="flap"></div> 
+        </div>
+
+        <div class="buttons">
+            <button id="open-btn">AÇ</button>
+            <button id="close-btn">KAPAT</button>
+        </div>
+    </div>
+
+    <script>
+        const envelope = document.getElementById('envelope');
+        const openBtn = document.getElementById('open-btn');
+        const closeBtn = document.getElementById('close-btn');
+
+        // Açma işlevi
+        openBtn.addEventListener('click', () => {
+            envelope.classList.add('open');
+        });
+
+        // Kapatma işlevi
+        closeBtn.addEventListener('click', () => {
+            envelope.classList.remove('open');
+        });
+    </script>
+</body>
+</html>
